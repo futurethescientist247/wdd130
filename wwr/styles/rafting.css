@@ -87,7 +87,8 @@ header nav a {
     bottom: 20px;
     left: 20px;
     width: 60%;
-    background-color: rgba(255, 255, 255, 0.85);
+    background-color: var(--accent2-color);
+    opacity: 0.9;
     border-radius: 8px;
 }
 
@@ -101,6 +102,7 @@ header nav a {
 footer {
     text-align: center;
     padding: 16px 0;
+    background-color: var(--secondary-color);
 }
 
 footer .socialmedia {
