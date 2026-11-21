@@ -41,12 +41,14 @@ article {
 
 .socialmedia a {
     text-decoration: none;
+    color: var(--accent1-color);
 }
 
+/* HEADER — CSS Grid: logo | nav */
 header {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto 1fr;
     align-items: center;
-    justify-content: space-between;
     padding: 16px 0;
 }
 
@@ -54,13 +56,23 @@ header .logo {
     width: 80px;
 }
 
+/* NAV — CSS Flex: horizontal links */
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+
 header nav a {
-    margin-left: 16px;
     text-decoration: none;
     color: var(--primary-color);
     font-weight: bold;
 }
 
+/* HERO */
 .hero {
     position: relative;
 }
@@ -77,8 +89,7 @@ header nav a {
     width: 100%;
     padding: 16px;
     text-align: center;
-    opacity: 0.7;
-    background-color: var(--accent1-color);
+    background-color: rgba(28, 43, 54, 0.85);
     color: #fff;
 }
 
@@ -99,16 +110,80 @@ header nav a {
     border-radius: 4px;
 }
 
-footer {
+/* HISTORY — CSS Grid: text | image+heading | text */
+.history {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.history-text p {
+    margin: 0;
+    padding: 0;
+}
+
+.history-image {
     text-align: center;
+}
+
+.history-image img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+/* ADVENTURES — CSS Grid: 5 figures across */
+.adventures {
+    text-align: center;
+}
+
+.adventure-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.adventure-grid figure {
+    margin: 0;
+}
+
+.adventure-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.adventure-grid figcaption {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: var(--accent1-color);
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     padding: 16px 0;
     background-color: var(--secondary-color);
 }
 
+footer p {
+    margin: 0;
+}
+
 footer .socialmedia {
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
+    align-items: center;
     gap: 16px;
+    margin: 0;
+    padding: 0;
 }
 
 footer .socialmedia img {
